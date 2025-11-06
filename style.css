@@ -1,0 +1,59 @@
+.card_front_page {
+    background-color: white;
+    background-image: url(./assets/images/Shape.svg);
+    background-repeat: no-repeat;
+    background-position: right;
+    height: 192px;
+    width: 336px;
+    padding: 25px;
+    display: flex;
+    border-radius: 10px;
+    background-size: cover;
+}
+
+.left_one h2 {
+    font-size: 14px;
+    color: #EE8A47;
+    margin: 0;
+}
+
+.left_one {
+    text-align: center;
+}
+
+.left_two {
+    font-size: 8px;
+    color: #3E3F50;
+}
+
+.left_sec,
+.right_sec {
+    width: 50%;
+}
+
+.right_sec{
+    text-align: right;
+}
+.right_one img {
+    height:62px ;
+    width: 107px;
+    filter: invert(1);
+}
+.right_two_part{
+    font-size: 10px;
+    display: flex;
+    justify-content: end;
+    color: #FFFFFF;
+}
+.right_two_part img{
+    padding-left: 5px;
+
+}
+.right_two{
+    padding-top: 40px;
+    
+}
+body{
+    background: #868686;
+    
+}
