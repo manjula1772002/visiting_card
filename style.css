@@ -1,29 +1,46 @@
+*:root{
+     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   
+}
+.full_sec{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    
+}
 .card_front_page {
     background-color: white;
     background-image: url(./assets/images/Shape.svg);
     background-repeat: no-repeat;
     background-position: right;
-    height: 192px;
-    width: 336px;
-    padding: 25px;
+    height: 182px;
+    width: 380px;
+    padding: 25px 18px;
     display: flex;
     border-radius: 10px;
     background-size: cover;
 }
 
-.left_one h2 {
-    font-size: 14px;
+.right_one h2 {
+     font-size: 14px;
     color: #EE8A47;
     margin: 0;
+    text-align: end;
+    font-weight:bold;
 }
 
-.left_one {
-    text-align: center;
+.right_one {
+    text-align: right;
+    margin-top: 14px;
+    padding-left: 2px;
 }
 
-.left_two {
-    font-size: 8px;
-    color: #3E3F50;
+.right_one_sec {
+    font-size: 11px;
+    color: #fff;
+    padding-top: 3px;
+    font-weight: bold;
 }
 
 .left_sec,
@@ -33,26 +50,27 @@
 
 .right_sec{
     text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
-.right_one img {
+.left_one img {
     height:62px ;
-    width: 107px;
-    filter: invert(1);
+    width: 120px;
 }
 .right_two_part{
-    font-size: 10px;
+    font-size: 11px;
     display: flex;
     justify-content: end;
     color: #FFFFFF;
+    margin: 4px;
 }
 .right_two_part img{
-    padding-left: 5px;
+    padding-left: 7px;
+    width: 15px;
 
 }
-.right_two{
-    padding-top: 40px;
-    
-}
+
 body{
     background: #868686;
     
